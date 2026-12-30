@@ -1,0 +1,948 @@
+{
+  "columnas": 6,
+  "filas": 7,
+  "celdas": [
+    {
+      "video": "dumbbell-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 0
+    },
+    {
+      "video": "incline-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 0
+    },
+    {
+      "video": "exercise-ball-dumbbell-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 0
+    },
+    {
+      "video": "chest-dip",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 0
+    },
+    {
+      "video": "barbell-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 0
+    },
+    {
+      "video": "push-up",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 0
+    },
+    {
+      "video": "pec-dec",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 1
+    },
+    {
+      "video": "dumbbell-flys",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 1
+    },
+    {
+      "video": "incline-dumbbell-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 1
+    },
+    {
+      "video": "cable-crossovers-bent-over",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 1
+    },
+    {
+      "video": "military-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 1
+    },
+    {
+      "video": "dumbbell-lateral-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 1
+    },
+    {
+      "video": "bent-over-low-pulley-rear-delt-fly",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 2
+    },
+    {
+      "video": "seated-arnold-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 2
+    },
+    {
+      "video": "cable-face-pull",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 2
+    },
+    {
+      "video": "dumbbell-front-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 2
+    },
+    {
+      "video": "two-arm-cable-lateral-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 2
+    },
+    {
+      "video": "seated-dumbbell-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 2
+    },
+    {
+      "video": "machine-reverse-fly",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 3
+    },
+    {
+      "video": "bent-over-dumbbell-reverse-fly",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 3
+    },
+    {
+      "video": "dumbbell-reverse-fly-on-incline-bench",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 3
+    },
+    {
+      "video": "cable-external-rotation",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 3
+    },
+    {
+      "video": "cable-internal-rotation",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 3
+    },
+    {
+      "video": "bench-supported-dumbbell-external-rotation",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 3
+    },
+    {
+      "video": "close-grip-bench-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 4
+    },
+    {
+      "video": "ez-bar-skullcrusher",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 4
+    },
+    {
+      "video": "weighted-tricep-dips",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 4
+    },
+    {
+      "video": "cable-tricep-extension-with-v-bar",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 4
+    },
+    {
+      "video": "two-arm-dumbbell-extension",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 4
+    },
+    {
+      "video": "tricep-bench-dip",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 4
+    },
+    {
+      "video": "one-arm-cable-extension",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 5
+    },
+    {
+      "video": "tricep-kickback",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 5
+    },
+    {
+      "video": "standing-barbell-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 5
+    },
+    {
+      "video": "incline-dumbbell-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 5
+    },
+    {
+      "video": "dumbbell-hammer-preacher-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 5
+    },
+    {
+      "video": "standing-hammer-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 5
+    },
+    {
+      "video": "ez-bar-preacher-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 0,
+      "fila": 6
+    },
+    {
+      "video": "cable-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 1,
+      "fila": 6
+    },
+    {
+      "video": "alternating-standing-dumbbell-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 2,
+      "fila": 6
+    },
+    {
+      "video": "concentration-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 3,
+      "fila": 6
+    },
+    {
+      "video": "seated-barbell-wrist-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 4,
+      "fila": 6
+    },
+    {
+      "video": "reverse-grip-barbell-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-01.webp",
+      "columna": 5,
+      "fila": 6
+    },
+    {
+      "video": "plate-pinch-carry",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 0
+    },
+    {
+      "video": "farmers-walk",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 0
+    },
+    {
+      "video": "reverse-barbell-wrist-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 0
+    },
+    {
+      "video": "dumbbell-wrist-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 0
+    },
+    {
+      "video": "barbell-shrug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 0
+    },
+    {
+      "video": "dumbbell-shrug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 0
+    },
+    {
+      "video": "barbell-upright-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 1
+    },
+    {
+      "video": "cable-shrug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 1
+    },
+    {
+      "video": "machine-shrug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 1
+    },
+    {
+      "video": "behind-the-back-barbell-shrug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 1
+    },
+    {
+      "video": "seated-cable-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 1
+    },
+    {
+      "video": "machine-t-bar-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 1
+    },
+    {
+      "video": "bent-over-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 2
+    },
+    {
+      "video": "chest-supported-dumbbell-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 2
+    },
+    {
+      "video": "high-inverted-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 2
+    },
+    {
+      "video": "pendlay-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 2
+    },
+    {
+      "video": "tripod-dumbbell-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 2
+    },
+    {
+      "video": "bent-over-dumbbell-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 2
+    },
+    {
+      "video": "machine-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 3
+    },
+    {
+      "video": "seated-high-cable-row",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 3
+    },
+    {
+      "video": "lat-pull-down",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 3
+    },
+    {
+      "video": "wide-grip-pull-up",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 3
+    },
+    {
+      "video": "straight-arm-lat-pull-down",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 3
+    },
+    {
+      "video": "chin-up",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 3
+    },
+    {
+      "video": "v-bar-pull-down",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 4
+    },
+    {
+      "video": "reverse-grip-lat-pull-down",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 4
+    },
+    {
+      "video": "lying-cable-pullover",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 4
+    },
+    {
+      "video": "superman",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 4
+    },
+    {
+      "video": "smith-machine-deadlift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 4
+    },
+    {
+      "video": "90-90-hip-crossover",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 4
+    },
+    {
+      "video": "rollover-into-v-sits",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 5
+    },
+    {
+      "video": "sit-up",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 5
+    },
+    {
+      "video": "lying-floor-leg-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 5
+    },
+    {
+      "video": "weighted-crunch",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 5
+    },
+    {
+      "video": "cable-crunch",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 5
+    },
+    {
+      "video": "abdominal-barbell-rollouts",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 5
+    },
+    {
+      "video": "dead-bug",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 0,
+      "fila": 6
+    },
+    {
+      "video": "tall-kneeling-cable-lift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 1,
+      "fila": 6
+    },
+    {
+      "video": "tall-kneeling-cable-chop",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 2,
+      "fila": 6
+    },
+    {
+      "video": "split-stance-cable-lift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 3,
+      "fila": 6
+    },
+    {
+      "video": "side-plank-with-hip-dip",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 4,
+      "fila": 6
+    },
+    {
+      "video": "dumbbell-side-bends",
+      "archivo": "assets/demostraciones/miniaturas/lamina-02.webp",
+      "columna": 5,
+      "fila": 6
+    },
+    {
+      "video": "low-wood-chop",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 0
+    },
+    {
+      "video": "barbell-hip-thrust",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 0
+    },
+    {
+      "video": "hyperextension",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 0
+    },
+    {
+      "video": "good-mornings",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 0
+    },
+    {
+      "video": "bodyweight-glute-bridge",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 0
+    },
+    {
+      "video": "curtsy-lunge",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 0
+    },
+    {
+      "video": "glute-kick-back",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 1
+    },
+    {
+      "video": "cable-glute-kickback",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 1
+    },
+    {
+      "video": "barbell-back-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 1
+    },
+    {
+      "video": "leg-press",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 1
+    },
+    {
+      "video": "machine-hack-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 1
+    },
+    {
+      "video": "exercise-ball-wall-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 1
+    },
+    {
+      "video": "front-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 2
+    },
+    {
+      "video": "leg-extension",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 2
+    },
+    {
+      "video": "dumbbell-goblet-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 2
+    },
+    {
+      "video": "bulgarian-split-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 2
+    },
+    {
+      "video": "dumbbell-walking-lunge",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 2
+    },
+    {
+      "video": "stiff-leg-deadlift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 2
+    },
+    {
+      "video": "seated-leg-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 3
+    },
+    {
+      "video": "exercise-ball-leg-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 3
+    },
+    {
+      "video": "nordic-hamstring-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 3
+    },
+    {
+      "video": "deadlifts",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 3
+    },
+    {
+      "video": "leg-curl",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 3
+    },
+    {
+      "video": "glute-ham-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 3
+    },
+    {
+      "video": "dumbbell-stiff-leg-deadlift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 4
+    },
+    {
+      "video": "dumbbell-romanian-deadlift",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 4
+    },
+    {
+      "video": "hip-adduction-machine",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 4
+    },
+    {
+      "video": "alternating-lateral-lunge-with-overhead-reach",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 4
+    },
+    {
+      "video": "deep-squat-prying",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 4
+    },
+    {
+      "video": "cable-hip-adduction",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 4
+    },
+    {
+      "video": "rocking-frog-stretch",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 5
+    },
+    {
+      "video": "adductor-foam-rolling",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 5
+    },
+    {
+      "video": "cable-hip-abduction",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 5
+    },
+    {
+      "video": "hip-abduction-machine",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 5
+    },
+    {
+      "video": "standing-machine-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 5
+    },
+    {
+      "video": "seated-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 5
+    },
+    {
+      "video": "45-degree-leg-press-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 0,
+      "fila": 6
+    },
+    {
+      "video": "bodyweight-standing-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 1,
+      "fila": 6
+    },
+    {
+      "video": "seated-dumbbell-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 2,
+      "fila": 6
+    },
+    {
+      "video": "donkey-calf-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 3,
+      "fila": 6
+    },
+    {
+      "video": "45-degree-toe-raise",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 4,
+      "fila": 6
+    },
+    {
+      "video": "knee-break-ankle-mobilization",
+      "archivo": "assets/demostraciones/miniaturas/lamina-03.webp",
+      "columna": 5,
+      "fila": 6
+    },
+    {
+      "video": "foam-rolling-anterior-calf",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 0
+    },
+    {
+      "video": "cradle-walk",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 1,
+      "fila": 0
+    },
+    {
+      "video": "fire-hydrant-circles",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 2,
+      "fila": 0
+    },
+    {
+      "video": "kneeling-posterior-hip-capsule-mobilization",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 3,
+      "fila": 0
+    },
+    {
+      "video": "cradle-walk-to-forward-lunge",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 4,
+      "fila": 0
+    },
+    {
+      "video": "foam-rolling-hip-flexor",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 5,
+      "fila": 0
+    },
+    {
+      "video": "hip-flexor-lacrosse-ball",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 1
+    },
+    {
+      "video": "it-band-foam-rolling",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 1,
+      "fila": 1
+    },
+    {
+      "video": "neck-tiger-tail",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 2,
+      "fila": 1
+    },
+    {
+      "video": "palmar-fascia-lacrosse-ball",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 3,
+      "fila": 1
+    },
+    {
+      "video": "plantar-fascia-lacrosse-ball",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 4,
+      "fila": 1
+    },
+    {
+      "video": "bench-t-spine-mobilization",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 5,
+      "fila": 1
+    },
+    {
+      "video": "quadruped-extension-rotation",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 2
+    },
+    {
+      "video": "foam-rolling-thoracic-spine",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 1,
+      "fila": 2
+    },
+    {
+      "video": "concept-2-rowing-machine",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 2,
+      "fila": 2
+    },
+    {
+      "video": "bodyweight-jump-squat",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 3,
+      "fila": 2
+    },
+    {
+      "video": "barbell-thruster",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 4,
+      "fila": 2
+    },
+    {
+      "video": "002",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 5,
+      "fila": 2
+    },
+    {
+      "video": "033",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 3
+    },
+    {
+      "video": "041",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 1,
+      "fila": 3
+    },
+    {
+      "video": "111",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 2,
+      "fila": 3
+    },
+    {
+      "video": "061",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 3,
+      "fila": 3
+    },
+    {
+      "video": "101",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 4,
+      "fila": 3
+    },
+    {
+      "video": "012",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 5,
+      "fila": 3
+    },
+    {
+      "video": "051",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 4
+    },
+    {
+      "video": "022",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 1,
+      "fila": 4
+    },
+    {
+      "video": "085",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 2,
+      "fila": 4
+    },
+    {
+      "video": "001",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 3,
+      "fila": 4
+    },
+    {
+      "video": "032",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 4,
+      "fila": 4
+    },
+    {
+      "video": "119",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 5,
+      "fila": 4
+    },
+    {
+      "video": "099",
+      "archivo": "assets/demostraciones/miniaturas/lamina-04.webp",
+      "columna": 0,
+      "fila": 5
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "001",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla libre",
+    "indicacion": "Baja con todo el pie apoyado."
+  },
+  {
+    "id": "002",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla goblet",
+    "indicacion": "Sostén la mancuerna al pecho."
+  },
+  {
+    "id": "003",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla frontal con mancuernas",
+    "indicacion": "Mantén los codos delante del cuerpo."
+  },
+  {
+    "id": "004",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla con pies juntos",
+    "indicacion": "Usa una base estrecha y estable."
+  },
+  {
+    "id": "005",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla sumo",
+    "indicacion": "Abre la base y orienta los pies hacia fuera."
+  },
+  {
+    "id": "006",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla con pausa",
+    "indicacion": "Haz una pausa breve en la parte baja."
+  },
+  {
+    "id": "007",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla con descenso lento",
+    "indicacion": "Controla la bajada antes de subir."
+  },
+  {
+    "id": "008",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla a caja",
+    "indicacion": "Llega a la caja con control."
+  },
+  {
+    "id": "009",
+    "grupo": "Sentadilla",
+    "nombre": "Sentadilla con talones elevados",
+    "indicacion": "Apoya los dos talones sobre la cuña."
+  },
+  {
+    "id": "010",
+    "grupo": "Sentadilla",
+    "nombre": "Pulso de sentadilla",
+    "indicacion": "Haz un recorrido corto cerca de la parte baja."
+  },
+  {
+    "id": "011",
+    "grupo": "Zancadas",
+    "nombre": "Zancada estática",
+    "indicacion": "Deja ambos pies en su posición."
+  },
+  {
+    "id": "012",
+    "grupo": "Zancadas",
+    "nombre": "Zancada inversa",
+    "indicacion": "Lleva un pie atrás antes de bajar."
+  },
+  {
+    "id": "013",
+    "grupo": "Zancadas",
+    "nombre": "Zancada hacia delante",
+    "indicacion": "Da un paso al frente y vuelve al centro."
+  },
+  {
+    "id": "014",
+    "grupo": "Zancadas",
+    "nombre": "Zancada lateral",
+    "indicacion": "Desplaza la cadera hacia la pierna de apoyo."
+  },
+  {
+    "id": "015",
+    "grupo": "Zancadas",
+    "nombre": "Zancada cruzada",
+    "indicacion": "Cruza el pie trasero con un paso corto."
+  },
+  {
+    "id": "016",
+    "grupo": "Zancadas",
+    "nombre": "Subida a banco",
+    "indicacion": "Coloca el pie completo en la superficie."
+  },
+  {
+    "id": "017",
+    "grupo": "Zancadas",
+    "nombre": "Descenso desde banco",
+    "indicacion": "Baja con control sobre la pierna de apoyo."
+  },
+  {
+    "id": "018",
+    "grupo": "Zancadas",
+    "nombre": "Sentadilla búlgara",
+    "indicacion": "Apoya el pie trasero en una superficie estable."
+  },
+  {
+    "id": "019",
+    "grupo": "Zancadas",
+    "nombre": "Zancada inversa con subida de rodilla",
+    "indicacion": "Vuelve al centro y eleva la rodilla."
+  },
+  {
+    "id": "020",
+    "grupo": "Zancadas",
+    "nombre": "Zancada inversa con deslizador",
+    "indicacion": "Mantén contacto con el deslizador."
+  },
+  {
+    "id": "021",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Bisagra de cadera sin carga",
+    "indicacion": "Lleva la cadera hacia atrás."
+  },
+  {
+    "id": "022",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Peso muerto rumano con mancuernas",
+    "indicacion": "Desliza las cargas cerca de las piernas."
+  },
+  {
+    "id": "023",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Rumano con apoyo escalonado",
+    "indicacion": "La pierna de delante lleva la mayor carga."
+  },
+  {
+    "id": "024",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Rumano a una pierna",
+    "indicacion": "Extiende la pierna libre al inclinarte."
+  },
+  {
+    "id": "025",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Buenos días",
+    "indicacion": "Inclina el tronco desde la cadera."
+  },
+  {
+    "id": "026",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Peso muerto con mancuernas",
+    "indicacion": "Inicia cada repetición con las cargas bajas."
+  },
+  {
+    "id": "027",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Peso muerto sumo",
+    "indicacion": "Usa una base amplia y las cargas al centro."
+  },
+  {
+    "id": "028",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Peso muerto con pesa rusa",
+    "indicacion": "Sujeta el asa con ambas manos."
+  },
+  {
+    "id": "029",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Hip thrust en banco",
+    "indicacion": "Apoya la parte alta de la espalda en el banco."
+  },
+  {
+    "id": "030",
+    "grupo": "Bisagra y glúteos",
+    "nombre": "Puente de glúteos",
+    "indicacion": "Eleva la cadera con los pies en el suelo."
+  },
+  {
+    "id": "031",
+    "grupo": "Empuje",
+    "nombre": "Flexión en pared",
+    "indicacion": "Mantén el tronco alineado al acercarte a la pared."
+  },
+  {
+    "id": "032",
+    "grupo": "Empuje",
+    "nombre": "Flexión inclinada",
+    "indicacion": "Coloca las manos sobre un banco estable."
+  },
+  {
+    "id": "033",
+    "grupo": "Empuje",
+    "nombre": "Flexión de pecho",
+    "indicacion": "El pecho y la cadera bajan juntos."
+  },
+  {
+    "id": "034",
+    "grupo": "Empuje",
+    "nombre": "Flexión con rodillas apoyadas",
+    "indicacion": "Mantén la línea entre rodillas, cadera y hombros."
+  },
+  {
+    "id": "035",
+    "grupo": "Empuje",
+    "nombre": "Flexión con manos juntas",
+    "indicacion": "Acerca las manos debajo del pecho."
+  },
+  {
+    "id": "036",
+    "grupo": "Empuje",
+    "nombre": "Flexión con manos abiertas",
+    "indicacion": "Mantén una apertura moderada."
+  },
+  {
+    "id": "037",
+    "grupo": "Empuje",
+    "nombre": "Flexión con pausa",
+    "indicacion": "Detente brevemente antes de empujar."
+  },
+  {
+    "id": "038",
+    "grupo": "Empuje",
+    "nombre": "Press de pecho en el suelo",
+    "indicacion": "Controla el recorrido de las mancuernas."
+  },
+  {
+    "id": "039",
+    "grupo": "Empuje",
+    "nombre": "Press cerrado en el suelo",
+    "indicacion": "Mantén las mancuernas cerca del centro."
+  },
+  {
+    "id": "040",
+    "grupo": "Empuje",
+    "nombre": "Aperturas en el suelo",
+    "indicacion": "Abre los brazos con codos ligeramente flexionados."
+  },
+  {
+    "id": "041",
+    "grupo": "Tirón",
+    "nombre": "Remo inclinado con mancuernas",
+    "indicacion": "Lleva los codos hacia atrás."
+  },
+  {
+    "id": "042",
+    "grupo": "Tirón",
+    "nombre": "Remo con agarre neutro",
+    "indicacion": "Mantén las palmas enfrentadas."
+  },
+  {
+    "id": "043",
+    "grupo": "Tirón",
+    "nombre": "Remo con agarre supino",
+    "indicacion": "Orienta las palmas hacia delante."
+  },
+  {
+    "id": "044",
+    "grupo": "Tirón",
+    "nombre": "Remo a un brazo con apoyo",
+    "indicacion": "Apoya la mano libre en el banco."
+  },
+  {
+    "id": "045",
+    "grupo": "Tirón",
+    "nombre": "Remo en plancha",
+    "indicacion": "Lleva una carga hacia el torso sin girarlo."
+  },
+  {
+    "id": "046",
+    "grupo": "Tirón",
+    "nombre": "Remo de pie con banda",
+    "indicacion": "Lleva el agarre hacia el abdomen."
+  },
+  {
+    "id": "047",
+    "grupo": "Tirón",
+    "nombre": "Remo sentado con banda",
+    "indicacion": "Siéntate erguido y lleva los codos atrás."
+  },
+  {
+    "id": "048",
+    "grupo": "Tirón",
+    "nombre": "Elevación W boca abajo",
+    "indicacion": "Levanta los brazos flexionados, en W."
+  },
+  {
+    "id": "049",
+    "grupo": "Tirón",
+    "nombre": "Elevación T boca abajo",
+    "indicacion": "Extiende los brazos a los lados."
+  },
+  {
+    "id": "050",
+    "grupo": "Tirón",
+    "nombre": "Apertura inversa inclinada",
+    "indicacion": "Abre los brazos sin cambiar la inclinación."
+  },
+  {
+    "id": "051",
+    "grupo": "Hombros",
+    "nombre": "Press de hombro con mancuernas",
+    "indicacion": "Empuja las cargas por encima de la cabeza."
+  },
+  {
+    "id": "052",
+    "grupo": "Hombros",
+    "nombre": "Press alterno de hombro",
+    "indicacion": "Sube un brazo a la vez."
+  },
+  {
+    "id": "053",
+    "grupo": "Hombros",
+    "nombre": "Press Arnold",
+    "indicacion": "Gira las manos mientras elevas las cargas."
+  },
+  {
+    "id": "054",
+    "grupo": "Hombros",
+    "nombre": "Elevación lateral",
+    "indicacion": "Eleva las manos hacia los lados."
+  },
+  {
+    "id": "055",
+    "grupo": "Hombros",
+    "nombre": "Elevación frontal",
+    "indicacion": "Eleva las manos frente al torso."
+  },
+  {
+    "id": "056",
+    "grupo": "Hombros",
+    "nombre": "Elevación en plano escapular",
+    "indicacion": "Eleva los brazos en una diagonal suave."
+  },
+  {
+    "id": "057",
+    "grupo": "Hombros",
+    "nombre": "Elevación lateral unilateral",
+    "indicacion": "Trabaja un brazo y estabiliza el torso."
+  },
+  {
+    "id": "058",
+    "grupo": "Hombros",
+    "nombre": "Apertura con banda al frente",
+    "indicacion": "Abre la banda a la altura del pecho."
+  },
+  {
+    "id": "059",
+    "grupo": "Hombros",
+    "nombre": "Elevación Y boca abajo",
+    "indicacion": "Busca una Y con los brazos."
+  },
+  {
+    "id": "060",
+    "grupo": "Hombros",
+    "nombre": "Encogimiento de hombros",
+    "indicacion": "Eleva los hombros y baja con control."
+  },
+  {
+    "id": "061",
+    "grupo": "Brazos",
+    "nombre": "Curl de bíceps con mancuernas",
+    "indicacion": "Mantén los codos al costado."
+  },
+  {
+    "id": "062",
+    "grupo": "Brazos",
+    "nombre": "Curl martillo",
+    "indicacion": "Apunta los pulgares hacia arriba."
+  },
+  {
+    "id": "063",
+    "grupo": "Brazos",
+    "nombre": "Curl alterno",
+    "indicacion": "Alterna los lados con control."
+  },
+  {
+    "id": "064",
+    "grupo": "Brazos",
+    "nombre": "Curl de concentración",
+    "indicacion": "Apoya el codo en el muslo."
+  },
+  {
+    "id": "065",
+    "grupo": "Brazos",
+    "nombre": "Curl inverso",
+    "indicacion": "Orienta las palmas hacia abajo."
+  },
+  {
+    "id": "066",
+    "grupo": "Brazos",
+    "nombre": "Extensión de tríceps sobre la cabeza",
+    "indicacion": "Extiende los codos sin abrirlos de más."
+  },
+  {
+    "id": "067",
+    "grupo": "Brazos",
+    "nombre": "Patada de tríceps",
+    "indicacion": "Deja el brazo superior quieto."
+  },
+  {
+    "id": "068",
+    "grupo": "Brazos",
+    "nombre": "Extensión de tríceps acostado",
+    "indicacion": "Flexiona los codos con control."
+  },
+  {
+    "id": "069",
+    "grupo": "Brazos",
+    "nombre": "Extensión de tríceps con banda",
+    "indicacion": "Lleva las manos hacia abajo."
+  },
+  {
+    "id": "070",
+    "grupo": "Brazos",
+    "nombre": "Flexión de muñeca sentado",
+    "indicacion": "Mueve la muñeca manteniendo el antebrazo apoyado."
+  },
+  {
+    "id": "071",
+    "grupo": "Centro frontal",
+    "nombre": "Plancha de antebrazos",
+    "indicacion": "Alinea cabeza, cadera y talones."
+  },
+  {
+    "id": "072",
+    "grupo": "Centro frontal",
+    "nombre": "Plancha alta",
+    "indicacion": "Mantén los hombros sobre las manos."
+  },
+  {
+    "id": "073",
+    "grupo": "Centro frontal",
+    "nombre": "Toques de hombro en plancha",
+    "indicacion": "Alterna la mano sin girar la cadera."
+  },
+  {
+    "id": "074",
+    "grupo": "Centro frontal",
+    "nombre": "Rodilla al frente en plancha",
+    "indicacion": "Lleva una rodilla hacia el pecho."
+  },
+  {
+    "id": "075",
+    "grupo": "Centro frontal",
+    "nombre": "Bicho muerto",
+    "indicacion": "Extiende brazo y pierna contrarios."
+  },
+  {
+    "id": "076",
+    "grupo": "Centro frontal",
+    "nombre": "Posición hueca",
+    "indicacion": "Separa hombros y piernas del suelo."
+  },
+  {
+    "id": "077",
+    "grupo": "Centro frontal",
+    "nombre": "Crunch abdominal",
+    "indicacion": "Eleva los hombros en un recorrido breve."
+  },
+  {
+    "id": "078",
+    "grupo": "Centro frontal",
+    "nombre": "Crunch inverso",
+    "indicacion": "Acerca las rodillas con un giro pélvico suave."
+  },
+  {
+    "id": "079",
+    "grupo": "Centro frontal",
+    "nombre": "Toques a los pies",
+    "indicacion": "Lleva las manos hacia los pies elevados."
+  },
+  {
+    "id": "080",
+    "grupo": "Centro frontal",
+    "nombre": "Elevación de piernas",
+    "indicacion": "Baja las piernas despacio."
+  },
+  {
+    "id": "081",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Plancha lateral",
+    "indicacion": "Apila hombro, cadera y tobillo."
+  },
+  {
+    "id": "082",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Plancha lateral con descenso de cadera",
+    "indicacion": "Desciende y eleva la cadera con control."
+  },
+  {
+    "id": "083",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Bicicleta abdominal",
+    "indicacion": "Alterna rodilla y codo contrarios."
+  },
+  {
+    "id": "084",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Giro sentado con rodillas flexionadas",
+    "indicacion": "Gira el tronco con los pies apoyados."
+  },
+  {
+    "id": "085",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Perro de caza",
+    "indicacion": "Extiende brazo y pierna contrarios."
+  },
+  {
+    "id": "086",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Superman",
+    "indicacion": "Eleva brazos y piernas en un recorrido pequeño."
+  },
+  {
+    "id": "087",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Extensión de espalda boca abajo",
+    "indicacion": "Eleva el pecho con control."
+  },
+  {
+    "id": "088",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Posición de oso",
+    "indicacion": "Deja las rodillas cerca del suelo."
+  },
+  {
+    "id": "089",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Toques de mano en oso",
+    "indicacion": "Aligera una mano sin perder la posición."
+  },
+  {
+    "id": "090",
+    "grupo": "Centro lateral y espalda",
+    "nombre": "Puente con marcha",
+    "indicacion": "Alterna las rodillas manteniendo alta la cadera."
+  },
+  {
+    "id": "091",
+    "grupo": "Cardio",
+    "nombre": "Marcha en el sitio",
+    "indicacion": "Alterna rodillas y brazos."
+  },
+  {
+    "id": "092",
+    "grupo": "Cardio",
+    "nombre": "Rodillas altas",
+    "indicacion": "Eleva cada rodilla de forma alternada."
+  },
+  {
+    "id": "093",
+    "grupo": "Cardio",
+    "nombre": "Saltos de tijera",
+    "indicacion": "Abre piernas y brazos al saltar."
+  },
+  {
+    "id": "094",
+    "grupo": "Cardio",
+    "nombre": "Tijera sin salto",
+    "indicacion": "Da un paso lateral al elevar los brazos."
+  },
+  {
+    "id": "095",
+    "grupo": "Cardio",
+    "nombre": "Saltos de cuerda simulados",
+    "indicacion": "Haz saltos cortos y círculos con las muñecas."
+  },
+  {
+    "id": "096",
+    "grupo": "Cardio",
+    "nombre": "Desplazamiento lateral",
+    "indicacion": "Mantén las rodillas ligeramente flexionadas."
+  },
+  {
+    "id": "097",
+    "grupo": "Cardio",
+    "nombre": "Pies rápidos",
+    "indicacion": "Alterna apoyos cortos en el sitio."
+  },
+  {
+    "id": "098",
+    "grupo": "Cardio",
+    "nombre": "Patinador lateral",
+    "indicacion": "Atrapa el desplazamiento con una pierna."
+  },
+  {
+    "id": "099",
+    "grupo": "Cardio",
+    "nombre": "Escaladores",
+    "indicacion": "Alterna rodillas desde la plancha."
+  },
+  {
+    "id": "100",
+    "grupo": "Cardio",
+    "nombre": "Boxeo de sombra",
+    "indicacion": "Alterna golpes rectos con la guardia alta."
+  },
+  {
+    "id": "101",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Elevación de talones de pie",
+    "indicacion": "Sube sobre el antepié y desciende despacio."
+  },
+  {
+    "id": "102",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Elevación de talón unilateral",
+    "indicacion": "Mantén la pierna de apoyo estable."
+  },
+  {
+    "id": "103",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Elevación de talones sentado",
+    "indicacion": "Conserva los pies alineados."
+  },
+  {
+    "id": "104",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Elevación de puntas",
+    "indicacion": "Mantén los talones apoyados."
+  },
+  {
+    "id": "105",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Abducción de cadera de pie",
+    "indicacion": "Mueve la pierna hacia un lado."
+  },
+  {
+    "id": "106",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Extensión de cadera de pie",
+    "indicacion": "Lleva una pierna hacia atrás sin arquear la espalda."
+  },
+  {
+    "id": "107",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Curl femoral de pie",
+    "indicacion": "Flexiona la rodilla y conserva el muslo estable."
+  },
+  {
+    "id": "108",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Almeja lateral",
+    "indicacion": "Abre la rodilla superior con los pies juntos."
+  },
+  {
+    "id": "109",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Elevación de pierna de lado",
+    "indicacion": "Eleva la pierna superior con control."
+  },
+  {
+    "id": "110",
+    "grupo": "Pierna y equilibrio",
+    "nombre": "Alcance en equilibrio",
+    "indicacion": "Alcanza al frente conservando el equilibrio."
+  },
+  {
+    "id": "111",
+    "grupo": "Movilidad",
+    "nombre": "Gato y vaca",
+    "indicacion": "Alterna la posición de la columna desde cuatro apoyos."
+  },
+  {
+    "id": "112",
+    "grupo": "Movilidad",
+    "nombre": "Libro abierto",
+    "indicacion": "Rota el brazo superior con las rodillas juntas."
+  },
+  {
+    "id": "113",
+    "grupo": "Movilidad",
+    "nombre": "Rotación torácica de pie",
+    "indicacion": "Gira el pecho con la cadera estable."
+  },
+  {
+    "id": "114",
+    "grupo": "Movilidad",
+    "nombre": "Deslizamiento de brazos en pared",
+    "indicacion": "Eleva los brazos manteniendo los codos controlados."
+  },
+  {
+    "id": "115",
+    "grupo": "Movilidad",
+    "nombre": "Movilidad de tobillo",
+    "indicacion": "Acerca la rodilla al frente con el talón apoyado."
+  },
+  {
+    "id": "116",
+    "grupo": "Movilidad",
+    "nombre": "Rotación de cadera 90/90",
+    "indicacion": "Cambia de lado con control en posición sentada."
+  },
+  {
+    "id": "117",
+    "grupo": "Movilidad",
+    "nombre": "Estiramiento de flexor de cadera",
+    "indicacion": "Avanza suavemente desde media rodilla."
+  },
+  {
+    "id": "118",
+    "grupo": "Movilidad",
+    "nombre": "Balanceo de aductor",
+    "indicacion": "Desplaza la cadera hacia atrás con una pierna extendida."
+  },
+  {
+    "id": "119",
+    "grupo": "Movilidad",
+    "nombre": "Postura del niño",
+    "indicacion": "Lleva la cadera hacia los talones."
+  },
+  {
+    "id": "120",
+    "grupo": "Movilidad",
+    "nombre": "Inclinación lateral de pie",
+    "indicacion": "Alarga un costado sin girar el pecho."
+  }
+]

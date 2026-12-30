@@ -1,0 +1,512 @@
+[
+  {
+    "nombre": "Sentadilla goblet",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/01.webp"
+  },
+  {
+    "nombre": "Press de pecho",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/02.webp"
+  },
+  {
+    "nombre": "Press sobre la cabeza",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/03.webp"
+  },
+  {
+    "nombre": "Elevaciones laterales",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/04.webp"
+  },
+  {
+    "nombre": "Remo inclinado",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/05.webp"
+  },
+  {
+    "nombre": "Zancada inversa",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/06.webp"
+  },
+  {
+    "nombre": "Plancha",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/07.webp"
+  },
+  {
+    "nombre": "Piernas con cargas",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/08.webp"
+  },
+  {
+    "nombre": "Tirón vertical",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/09.webp"
+  },
+  {
+    "nombre": "Curl de bíceps",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/10.webp"
+  },
+  {
+    "nombre": "Bisagra",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/11.webp"
+  },
+  {
+    "nombre": "Flexiones",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/12.webp"
+  },
+  {
+    "nombre": "Caminata",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/13.webp"
+  },
+  {
+    "nombre": "Carrera exterior",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/14.webp"
+  },
+  {
+    "nombre": "Cardio de boxeo",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/15.webp"
+  },
+  {
+    "nombre": "Cardio de bajo impacto",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/16.webp"
+  },
+  {
+    "nombre": "Ciclismo interior",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/17.webp"
+  },
+  {
+    "nombre": "Boxeo de sombra",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/18.webp"
+  },
+  {
+    "nombre": "Escaladores",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/19.webp"
+  },
+  {
+    "nombre": "Saltar cuerda",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/20.webp"
+  },
+  {
+    "nombre": "Saltos de tijera",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/21.webp"
+  },
+  {
+    "nombre": "Subida a banco",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/22.webp"
+  },
+  {
+    "nombre": "Remo interior",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/23.webp"
+  },
+  {
+    "nombre": "Circuito de cardio",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/24.webp"
+  },
+  {
+    "nombre": "Yoga",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/25.webp"
+  },
+  {
+    "nombre": "Respiración",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/26.webp"
+  },
+  {
+    "nombre": "Movilidad de cadera",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/27.webp"
+  },
+  {
+    "nombre": "Movilidad de hombros",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/28.webp"
+  },
+  {
+    "nombre": "Rotación torácica",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/29.webp"
+  },
+  {
+    "nombre": "Movilidad de tobillo",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/30.webp"
+  },
+  {
+    "nombre": "Inclinación lateral",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/31.webp"
+  },
+  {
+    "nombre": "Pilates",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/32.webp"
+  },
+  {
+    "nombre": "Puente",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/33.webp"
+  },
+  {
+    "nombre": "Perro de caza",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/34.webp"
+  },
+  {
+    "nombre": "Gato y vaca",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/35.webp"
+  },
+  {
+    "nombre": "Recuperación",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/36.webp"
+  },
+  {
+    "nombre": "Entrena en casa",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/37.webp"
+  },
+  {
+    "nombre": "Pesas rusas",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/38.webp"
+  },
+  {
+    "nombre": "Mancuernas",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/39.webp"
+  },
+  {
+    "nombre": "Bandas",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/40.webp"
+  },
+  {
+    "nombre": "Equilibrio",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/41.webp"
+  },
+  {
+    "nombre": "Primeros pasos",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/42.webp"
+  },
+  {
+    "nombre": "Postura",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/43.webp"
+  },
+  {
+    "nombre": "Sentadillas",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/44.webp"
+  },
+  {
+    "nombre": "Centro",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/45.webp"
+  },
+  {
+    "nombre": "Calentamiento",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/46.webp"
+  },
+  {
+    "nombre": "Vuelta a la calma",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/47.webp"
+  },
+  {
+    "nombre": "Entrena al aire libre",
+    "familia": "portadas",
+    "archivo": "assets/fotos/portadas/48.webp"
+  },
+  {
+    "nombre": "Entrenadores 1",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/01.webp"
+  },
+  {
+    "nombre": "Entrenadores 2",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/02.webp"
+  },
+  {
+    "nombre": "Entrenadores 3",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/03.webp"
+  },
+  {
+    "nombre": "Entrenadores 4",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/04.webp"
+  },
+  {
+    "nombre": "Entrenadores 5",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/05.webp"
+  },
+  {
+    "nombre": "Entrenadores 6",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/06.webp"
+  },
+  {
+    "nombre": "Entrenadores 7",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/07.webp"
+  },
+  {
+    "nombre": "Entrenadores 8",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/08.webp"
+  },
+  {
+    "nombre": "Entrenadores 9",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/09.webp"
+  },
+  {
+    "nombre": "Entrenadores 10",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/10.webp"
+  },
+  {
+    "nombre": "Entrenadores 11",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/11.webp"
+  },
+  {
+    "nombre": "Entrenadores 12",
+    "familia": "entrenadores",
+    "archivo": "assets/fotos/entrenadores/12.webp"
+  },
+  {
+    "nombre": "Colecciones 1",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/01.webp"
+  },
+  {
+    "nombre": "Colecciones 2",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/02.webp"
+  },
+  {
+    "nombre": "Colecciones 3",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/03.webp"
+  },
+  {
+    "nombre": "Colecciones 4",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/04.webp"
+  },
+  {
+    "nombre": "Colecciones 5",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/05.webp"
+  },
+  {
+    "nombre": "Colecciones 6",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/06.webp"
+  },
+  {
+    "nombre": "Colecciones 7",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/07.webp"
+  },
+  {
+    "nombre": "Colecciones 8",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/08.webp"
+  },
+  {
+    "nombre": "Colecciones 1",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/09.webp"
+  },
+  {
+    "nombre": "Colecciones 2",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/10.webp"
+  },
+  {
+    "nombre": "Colecciones 3",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/11.webp"
+  },
+  {
+    "nombre": "Colecciones 4",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/12.webp"
+  },
+  {
+    "nombre": "Colecciones 5",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/13.webp"
+  },
+  {
+    "nombre": "Colecciones 6",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/14.webp"
+  },
+  {
+    "nombre": "Colecciones 7",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/15.webp"
+  },
+  {
+    "nombre": "Colecciones 8",
+    "familia": "colecciones",
+    "archivo": "assets/fotos/colecciones/16.webp"
+  },
+  {
+    "nombre": "Biblioteca 1",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/01.webp"
+  },
+  {
+    "nombre": "Biblioteca 2",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/02.webp"
+  },
+  {
+    "nombre": "Biblioteca 3",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/03.webp"
+  },
+  {
+    "nombre": "Biblioteca 4",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/04.webp"
+  },
+  {
+    "nombre": "Biblioteca 5",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/05.webp"
+  },
+  {
+    "nombre": "Biblioteca 6",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/06.webp"
+  },
+  {
+    "nombre": "Biblioteca 7",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/07.webp"
+  },
+  {
+    "nombre": "Biblioteca 8",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/08.webp"
+  },
+  {
+    "nombre": "Biblioteca 9",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/09.webp"
+  },
+  {
+    "nombre": "Biblioteca 10",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/10.webp"
+  },
+  {
+    "nombre": "Biblioteca 11",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/11.webp"
+  },
+  {
+    "nombre": "Biblioteca 12",
+    "familia": "categorias",
+    "archivo": "assets/fotos/categorias/12.webp"
+  },
+  {
+    "nombre": "Bienvenida 1",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/01.webp"
+  },
+  {
+    "nombre": "Bienvenida 2",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/02.webp"
+  },
+  {
+    "nombre": "Bienvenida 3",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/03.webp"
+  },
+  {
+    "nombre": "Bienvenida 4",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/04.webp"
+  },
+  {
+    "nombre": "Bienvenida 5",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/05.webp"
+  },
+  {
+    "nombre": "Bienvenida 6",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/06.webp"
+  },
+  {
+    "nombre": "Bienvenida 7",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/07.webp"
+  },
+  {
+    "nombre": "Bienvenida 8",
+    "familia": "bienvenida",
+    "archivo": "assets/fotos/bienvenida/08.webp"
+  },
+  {
+    "nombre": "Grano fino",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/01.webp"
+  },
+  {
+    "nombre": "Cemento oscuro",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/02.webp"
+  },
+  {
+    "nombre": "Madera mate",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/03.webp"
+  },
+  {
+    "nombre": "Caucho de gimnasio",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/04.webp"
+  },
+  {
+    "nombre": "Tejido deportivo",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/05.webp"
+  },
+  {
+    "nombre": "Luz difusa de estudio",
+    "familia": "texturas",
+    "archivo": "assets/fotos/texturas/06.webp"
+  }
+]
