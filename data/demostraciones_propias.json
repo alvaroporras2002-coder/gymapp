@@ -1,0 +1,240 @@
+{
+  "002": {
+    "id": "002",
+    "equipo": [
+      "Mancuerna"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/002.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/002.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/002.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/002/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "5efbcc9dde1e012def79a9dc7026b33ac5c1fd2ec864147144fc132e1a5d6af3",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "033": {
+    "id": "033",
+    "equipo": [
+      "Peso corporal"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/033.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/033.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/033.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/033/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "d5e18dd8fb9902c1c5533b543bd6daa5dce179e741b59a0fe57eac40fc9beb8d",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "041": {
+    "id": "041",
+    "equipo": [
+      "Mancuernas"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/041.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/041.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/041.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/041/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "618a724176e46395536f7aa7af95b6ac0a9bd0844a6cb4d103dbeba4636c88ed",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "111": {
+    "id": "111",
+    "equipo": [
+      "Colchoneta"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/111.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/111.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/111.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/111/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "4ff1784917d748e1ae31345d715b0de97ad05af37f8e92d7db0c32bce67cc873",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "061": {
+    "id": "061",
+    "equipo": [
+      "Mancuernas"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/061.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/061.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/061.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/061/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "ed076bc5f2662606ff85e8994f75702a437ce88da8232d8a51079f85f31d5ac6",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "101": {
+    "id": "101",
+    "equipo": [
+      "Peso corporal"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/101.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/101.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/101.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/101/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "487add71e98b8b5ded57cb5c9b6a6b29f29fac44a2f95e60055e820106af7714",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "012": {
+    "id": "012",
+    "equipo": [
+      "Peso corporal"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/012.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/012.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/012.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/012/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "af5aa0060468d086a3f5a6477fcfa69933b01f7de25066091e755985e69454b2",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "051": {
+    "id": "051",
+    "equipo": [
+      "Mancuernas"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/051.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/051.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/051.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/051/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "9f1c3cfba1e5dcd9e34cda3ad8492c63b655a1af2d9c13a496be9cf4858c61e8",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "022": {
+    "id": "022",
+    "equipo": [
+      "Mancuernas"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/022.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/022.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/022.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/022/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "ef532089475e3ebf513a1035304ffe3466e27840aff1a14c85ef193a31bdfd63",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "085": {
+    "id": "085",
+    "equipo": [
+      "Colchoneta"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/085.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/085.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/085.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/085/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "531a7c6501673bfdf78e894e60f1d4bb08eb1ae647293673e8e3d102f228aae7",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "001": {
+    "id": "001",
+    "equipo": [
+      "Peso corporal"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/001.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/001.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/001.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/001/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "991c72de33d85b40b5a1cbd0da09e152e39620ca2652055c1f30e4c78f6e22dc",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "032": {
+    "id": "032",
+    "equipo": [
+      "Banco"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/032.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/032.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/032.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/032/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "1671f1771f50009c9cab95ba472a13af0589458808f904296726a91788d099eb",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "119": {
+    "id": "119",
+    "equipo": [
+      "Colchoneta"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/119.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/119.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/119.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/119/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "153e67d7d9014f49ad07552c264944cea20c0f6a3c989627a748385e3d55b5d0",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  },
+  "099": {
+    "id": "099",
+    "equipo": [
+      "Peso corporal"
+    ],
+    "archivo": "assets/demostraciones/videos/intervalo/099.mp4",
+    "poster": "assets/demostraciones/posters/intervalo/099.webp",
+    "gif": "assets/demostraciones/vistas-previas/intervalo/099.gif",
+    "fotogramas": "assets/demostraciones/fotogramas/intervalo/099/",
+    "origen": null,
+    "fuente": "Intervalo · secuencia fotorrealista generada",
+    "fotogramas_originales": 16,
+    "fps_video": 30,
+    "sha256": "030bbd855d3e8627ec990ffc075ee4d44e14abf811866bc9223f55934c86c370",
+    "segundos": 2.866667,
+    "fotogramas_mp4": 86
+  }
+}

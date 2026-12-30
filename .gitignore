@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+assets/demostraciones/videos/
+assets/demostraciones/posters/
+assets/demostraciones/vistas-previas/
+assets/demostraciones/fotogramas/
+assets/fotos/*/
