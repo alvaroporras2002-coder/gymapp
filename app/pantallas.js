@@ -141,7 +141,8 @@ globalThis.IntervaloPantallas = (() => {
       return title('Hoy',dateLabel(new Date()))+
         lanes(metrics)+`<div class="double"><div class="panel">${numeric(metrics.steps,'Pasos','lilac')}${spark(sample?[20,30,60,40,90,27,45]:[0,0,0,0,0,0,0],'lilac')}</div><div class="panel">${numeric(metrics.distance,'Distancia','aqua')}${spark(sample?[18,22,40,68,43,75,81]:[0,0,0,0,0,0,metrics.distance==='—'?0:70],'aqua')}</div></div>`+
         label('Tu clase de hoy',link('clases','Ver clases'))+hero(ctx.preferences[0]||'strength','','previa')+
-        `<div class="subnav">${link('semanal','Actividad semanal')}${link('historial','Historial')}${sample?mark('Datos de ejemplo'):''}</div>`;
+        `<div class="subnav">${link('semanal','Actividad semanal')}${link('historial','Historial')}${sample?mark('Datos de ejemplo'):''}</div>`+
+        list([['▥','Nutrición','Diario de comidas y escáner','›','acid','nutricion']]);
     }],
     semanal: ['Hoy', ctx=>{
       const dates=weekDates(), date=dates[ctx.day];
@@ -229,6 +230,7 @@ globalThis.IntervaloPantallas = (() => {
       ['◎','Preferencias','Actividades que quieres ver','›','lilac','preferencias'],
       ['▷','Tu sesión','Ejercicios que añadiste','›','pink','sesion'],
       ['◇','Ejercicios','Catálogo de lanzamiento y original','›','aqua','ejercicios'],
+      ['▥','Nutrición','Diario de comidas y escáner','›','acid','nutricion'],
     ])],
     'crear-plan': ['Perfil',ctx=>title('Tu plan de clases','Preferencias de entrenamiento')+
       label('Días disponibles')+weekChoice(ctx.planDraft.days,'plan-day')+label('Duración por sesión')+chips(optionDuration.map(n=>n+' min'),ctx.planDraft.duration,'plan-duration')+

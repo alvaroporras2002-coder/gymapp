@@ -38,6 +38,7 @@ let tickInterval = 0;
 let toastTimeout = 0;
 
 const experience = globalThis.IntervaloPantallas;
+const nutrition = globalThis.IntervaloNutricion;
 const tabs = [
   ['hoy','⌂','Hoy'], ['clases','▷','Clases'], ['actividad','≋','Actividad'], ['perfil','◎','Perfil'],
 ];
@@ -135,8 +136,9 @@ function render(refocus) {
   const [requested, rawId=''] = location.hash.slice(1).split('/');
   let id = '';
   try { id = decodeURIComponent(rawId); } catch {}
-  const routes = {...legacy,...experience.screens};
+  const routes = {...legacy,...experience.screens,...nutrition.screens};
   state.tab = Object.hasOwn(routes,requested) ? requested : 'hoy';
+  nutrition.beforeRender(state.tab);
   const [area, view] = routes[state.tab];
   $('area').textContent = area;
   $('nav').innerHTML = tabs.map(([key, icon, name]) =>
