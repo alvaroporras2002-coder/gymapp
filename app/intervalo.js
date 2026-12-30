@@ -1,6 +1,6 @@
 'use strict';
 
-const {plan, biblioteca, fotos, lanzamiento, miniaturas} = globalThis.INTERVALO_CATALOGO;
+const {plan, biblioteca, lanzamiento, miniaturas} = globalThis.INTERVALO_CATALOGO;
 const $ = id => document.getElementById(id);
 const screen = $('vista');
 const dialog = $('ficha');
@@ -21,7 +21,6 @@ const entries = [
   ...biblioteca.map(d => ({...d, media:d, key:'b-'+d.id})),
 ];
 const byKey = new Map(entries.map(d => [d.key, d]));
-const ready = plan.filter(d => d.media).length;
 const collections = {
   lanzamiento: lanzamiento.map(key => byKey.get(key)),
   plan: entries.filter(item => item.key.startsWith('p-')),
@@ -38,10 +37,32 @@ let workout = null;
 let tickInterval = 0;
 let toastTimeout = 0;
 
+const experience = globalThis.IntervaloPantallas;
 const tabs = [
-  ['hoy','⌂','Hoy'], ['ejercicios','◇','Ejercicios'], ['sesion','▷','Sesión'], ['progreso','≋','Progreso'],
+  ['hoy','⌂','Hoy'], ['clases','▷','Clases'], ['actividad','≋','Actividad'], ['perfil','◎','Perfil'],
 ];
-const photo = (family, n) => fotos.filter(f => f.familia === family)[n]?.archivo;
+const emptyFilters = () => ({duration:null, gear:null, intensity:null, zone:null, coach:null});
+const availableClasses = keys => Array.isArray(keys) ? keys.filter(key => Object.hasOwn(experience.classData,key)) : [];
+const defaultPlan = {days:[0,2,4],duration:1,types:['strength','stretch']};
+const storedPlan = fromDisk('plan-clases', null);
+const normalizedPlan = storedPlan && {
+  days:Array.isArray(storedPlan.days) ? storedPlan.days.filter(n => Number.isInteger(n) && n>=0 && n<7) : [],
+  duration:[0,1,2].includes(storedPlan.duration) ? storedPlan.duration : 1,
+  types:availableClasses(storedPlan.types),
+};
+const validPlan = normalizedPlan?.days.length && normalizedPlan.types.length ? normalizedPlan : null;
+const ui = {
+  day:(new Date().getDay()+6)%7, trend:0, historyFilter:0, classQuery:'', filters:emptyFilters(), yoga:0, library:0,
+  saved:availableClasses(fromDisk('clases-guardadas', [])),
+  recentClasses:availableClasses(fromDisk('clases-recientes', [])),
+  preferences:availableClasses(fromDisk('preferencias', ['strength','yoga','cycle'])),
+  trainingPlan:validPlan, planDraft:structuredClone(validPlan || defaultPlan),
+  intervals:{warmup:5,work:3,rest:2,repeat:4,cooldown:5,...fromDisk('intervalos', {})},
+  summary:null,
+};
+let classWorkout = null;
+let activity = null;
+let activeTimer = 0;
 const posterFallbacks = new Map(miniaturas.celdas.map(cell => [cell.video,cell]));
 function posterStyle(media) {
   const cell = media && posterFallbacks.get(media.id);
@@ -71,13 +92,6 @@ function card(row) {
 }
 function totals(list) {
   return `<div class="totals">${list.map(([amount,label])=>`<div class="total"><b>${amount}</b><span>${esc(label)}</span></div>`).join('')}</div>`;
-}
-function home() {
-  const cover = photo('bienvenida', 0);
-  const picked = collections.lanzamiento.slice(0,6);
-  return caption('Intervalo','Hoy') + `<section class="hero">${cover?`<img alt="" src="${esc(cover)}">`:''}<div><span class="over">Biblioteca de movimiento</span><h2>Entrena a tu ritmo</h2><p>Mira la demostración, arma tu sesión y lleva el registro.</p><a class="btnlink" href="#ejercicios">Ver ejercicios ↗</a></div></section>` +
-    totals([[lanzamiento.length,'Ejercicios de lanzamiento'],[ready,'Originales con video'],[history.length,'Registros locales']]) +
-    `<section class="section"><h2>Explora los movimientos</h2></section><div class="grid">${picked.map(card).join('')}</div>`;
 }
 function exercises() {
   return caption('Catálogo de movimiento','Ejercicios') +
@@ -110,19 +124,36 @@ function session() {
       : '<div class="focus-text"><p>Añade los ejercicios que quieras entrenar desde el catálogo.</p></div><a class="btnlink" href="#ejercicios">Explorar ejercicios</a>');
 }
 function progress() {
-  const count = history.filter(d => d.type==='sesion').length;
+  const count = history.filter(d => d.type==='sesion'||d.type==='clase').length;
+  const sets = history.filter(d => d.type==='serie').length;
   return caption('Historial de este dispositivo','Progreso') +
-    `<div class="section">${totals([[count,'Sesiones completas'],[history.length-count,'Series registradas'],[queue.length,'Ejercicios en tu sesión']])}</div>` +
+    `<div class="section">${totals([[count,'Sesiones completas'],[sets,'Series registradas'],[queue.length,'Ejercicios en tu sesión']])}</div>` +
     (history.length ? `<ol class="queue">${history.map(d=>`<li><b>${esc(d.title)}</b><span>${esc(new Date(d.date).toLocaleDateString('es'))}</span></li>`).join('')}</ol>` : '<p class="lede">Aquí verás tus sesiones y las series que registres.</p>');
 }
-function render() {
-  const requested = location.hash.slice(1);
-  state.tab = tabs.some(([key])=>key===requested) ? requested : 'hoy';
-  $('nav').innerHTML = tabs.map(([id, icon, name]) =>
-    `<a href="#${id}" ${id===state.tab?'aria-current="page"':''}><i aria-hidden="true">${icon}</i>${name}</a>`).join('');
-  screen.innerHTML = ({hoy:home, ejercicios:exercises, sesion:session, progreso:progress})[state.tab]();
+const legacy = {ejercicios:['Clases',exercises], sesion:['Clases',session], progreso:['Actividad',progress]};
+function render(refocus) {
+  const [requested, rawId=''] = location.hash.slice(1).split('/');
+  let id = '';
+  try { id = decodeURIComponent(rawId); } catch {}
+  const routes = {...legacy,...experience.screens};
+  state.tab = Object.hasOwn(routes,requested) ? requested : 'hoy';
+  const [area, view] = routes[state.tab];
+  $('area').textContent = area;
+  $('nav').innerHTML = tabs.map(([key, icon, name]) =>
+    `<a href="#${key}" ${area===name?'aria-current="page"':''}><i aria-hidden="true">${icon}</i>${name}</a>`).join('');
+  const classTime = classTiming();
+  const context = {...ui,history,workout:classWorkout,step:classWorkout?.steps[classWorkout.index],
+    ...classTime,activity,runningSeconds:activitySeconds()};
+  screen.className = 'vista-' + state.tab;
+  screen.innerHTML = view(context,id);
   if (state.tab==='ejercicios') filter(true);
   installImageFallbacks(screen);
+  const video = $('video-clase');
+  if (video && context.step?.media) {
+    video.controls = classWorkout.running && reducedMotion.matches;
+    bindVideo(context.step.media,video,$('media-clase-error'),classWorkout.running);
+  }
+  if (refocus) screen.querySelector(refocus)?.focus({preventScroll:true});
 }
 function show(title, markup) {
   dialog.innerHTML = `<header class="sheet-title"><h2 id="ficha-titulo">${esc(title)}</h2>${button('×','data-cerrar aria-label="Cerrar"')}</header>${markup}`;
@@ -131,7 +162,9 @@ function show(title, markup) {
 function attachVideo(record, autoplay) {
   const video = dialog.querySelector('video');
   const message = dialog.querySelector('.media-message');
-  if (!video) return;
+  if (video) bindVideo(record,video,message,autoplay);
+}
+function bindVideo(record, video, message, autoplay) {
   let externalAttempted = false;
   video.addEventListener('error', () => {
     if (record.origen && !externalAttempted) {
@@ -141,7 +174,8 @@ function attachVideo(record, autoplay) {
       return;
     }
     video.hidden = true;
-    message.textContent = 'El video no está disponible. Instala el paquete de medios para reproducirlo localmente.';
+    message.hidden = false;
+    message.textContent = 'El video no está disponible. Puedes seguir las instrucciones del bloque.';
   });
   video.src = record.archivo;
   if (autoplay && !reducedMotion.matches) video.play().catch(()=>{});
@@ -161,8 +195,8 @@ function openExercise(key) {
   show(row.nombre, videoMarkup(media) + `<p class="detail">${esc(row.indicacion)}</p><div>${media.equipo.map(s=>`<span class="chip">${esc(s)}</span>`).join('')}</div><p class="small detail">${esc(media.fuente)}</p><div class="row-controls ficha-buttons">${button('Registrar serie',`data-registrar="${key}"`,'primary')}${button(inQueue?'✓ En tu sesión':'+ Añadir a sesión',`data-agregar="${key}" aria-pressed="${inQueue}"`)}</div>`);
   attachVideo(media, true);
 }
-function log(type,title) {
-  history.unshift({type,title,date:new Date().toISOString()});
+function log(type,title, details = {}) {
+  history.unshift({...details,type,title,id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),date:new Date().toISOString()});
   toDisk('historial',history);
 }
 function time(ms) {
@@ -222,10 +256,286 @@ function togglePause(button) {
   }
 }
 
+function navigate(route) {
+  if (location.hash === '#' + route) render();
+  else location.hash = route;
+}
+function startActiveTimer() {
+  if (!activeTimer) activeTimer = setInterval(updateActiveScreens,250);
+}
+function stopIdleTimer() {
+  if (!classWorkout?.running && !activity?.running) {
+    clearInterval(activeTimer);
+    activeTimer = 0;
+  }
+}
+function classTiming() {
+  if (!classWorkout) return {};
+  const w = classWorkout;
+  const remaining = w.running ? Math.max(0,w.deadline-Date.now()) : w.remaining;
+  return {
+    remaining:Math.ceil(remaining/1000),
+    elapsed:Math.floor((w.steps[w.index].start+w.steps[w.index].duration-remaining)/1000),
+  };
+}
+function beginClass(key) {
+  if (!Object.hasOwn(experience.classData,key)) return;
+  if (classWorkout) return navigate(classWorkout.running?'clase-en-vivo':'clase-en-pausa');
+  const c = experience.classData[key];
+  const exercises = c.exercises.map(entry => {
+    if (Array.isArray(entry)) return {title:entry[0],note:entry[1]};
+    const record = byKey.get(entry);
+    return {title:record.nombre,note:record.indicacion,media:record.media};
+  });
+  const total = c.minutes*60;
+  const count = exercises.length*c.rounds;
+  const block = Math.floor((total*1000-(count-1)*12000)/count);
+  const steps = [];
+  let start = 0;
+  for (let i=0; i<count; i++) {
+    if (i) {
+      steps.push({title:'Descanso',note:'Prepárate para el siguiente movimiento.',duration:12000,start});
+      start += 12000;
+    }
+    const duration = i===count-1 ? total*1000-start : block;
+    steps.push({...exercises[i%exercises.length],duration,start});
+    start += duration;
+  }
+  classWorkout = {classId:key,steps,index:0,total,remaining:block,deadline:Date.now()+block,running:true,completed:0,actual:0};
+  ui.recentClasses = [key,...ui.recentClasses.filter(id=>id!==key)];
+  toDisk('clases-recientes',ui.recentClasses);
+  startActiveTimer();
+  navigate('clase-en-vivo');
+}
+function classBlockTime(w) {
+  return w.steps[w.index].duration - (w.running ? Math.max(0,w.deadline-Date.now()) : w.remaining);
+}
+function finishClass() {
+  const w = classWorkout;
+  if (!w) return;
+  ui.summary = {type:'clase',classId:w.classId,title:experience.classData[w.classId].name,
+    duration:Math.ceil((w.actual+classBlockTime(w))/1000),completed:w.completed,
+    finished:w.completed===w.steps.filter(step=>step.title!=='Descanso').length};
+  classWorkout = null;
+  stopIdleTimer();
+  navigate('resumen');
+}
+function classStep(timed = false, repeat = false) {
+  const w = classWorkout;
+  if (!w) return;
+  w.actual += classBlockTime(w);
+  if (timed && w.steps[w.index].title!=='Descanso') w.completed++;
+  if (!repeat && w.index===w.steps.length-1) {
+    w.remaining = w.steps[w.index].duration;
+    w.running = false;
+    finishClass();
+    return;
+  }
+  if (!repeat) w.index++;
+  w.remaining = w.steps[w.index].duration;
+  w.deadline = Date.now()+w.remaining;
+  if (state.tab==='clase-en-vivo') render();
+}
+function pauseClass() {
+  if (!classWorkout?.running) return;
+  classWorkout.remaining = Math.max(0,classWorkout.deadline-Date.now());
+  classWorkout.running = false;
+  stopIdleTimer();
+}
+function resumeClass() {
+  if (!classWorkout || classWorkout.running) return;
+  classWorkout.running = true;
+  classWorkout.deadline = Date.now()+classWorkout.remaining;
+  startActiveTimer();
+  navigate('clase-en-vivo');
+}
+function activitySeconds() {
+  if (!activity) return 0;
+  return Math.floor((activity.accumulated+(activity.running?Date.now()-activity.since:0))/1000);
+}
+function geoDistance(from, to) {
+  const rad = n => n*Math.PI/180;
+  const h = Math.sin(rad(to.latitude-from.latitude)/2)**2 +
+    Math.cos(rad(from.latitude))*Math.cos(rad(to.latitude))*Math.sin(rad(to.longitude-from.longitude)/2)**2;
+  return 12742000*Math.asin(Math.sqrt(Math.min(1,h)));
+}
+function startTracking() {
+  const a = activity;
+  if (!a || !['carrera','caminata'].includes(a.mode)) return;
+  if (!navigator.geolocation) {
+    a.gpsStatus = 'GPS no disponible. El cronómetro sigue activo.';
+    return;
+  }
+  a.gpsStatus = 'Buscando señal GPS…';
+  a.watch = navigator.geolocation.watchPosition(({coords,timestamp}) => {
+    if (activity!==a || !a.running || a.watch===null || coords.accuracy>60) return;
+    a.gpsStatus = 'GPS activo';
+    const old = a.last;
+    if (!old) {a.last={coords,timestamp};return;}
+    const meters = geoDistance(old.coords,coords);
+    if (meters < 4 || timestamp<=old.timestamp || meters/((timestamp-old.timestamp)/1000)>12) return;
+    a.distance += meters;
+    a.last = {coords,timestamp};
+    const second = activitySeconds();
+    while (a.splits.length < Math.floor(a.distance/1000)) {
+      a.splits.push(Math.max(1,second-a.lastSplit));
+      a.lastSplit = second;
+    }
+  }, error => {
+    if (activity!==a || !a.running || a.watch===null) return;
+    a.gpsStatus = error.code===1 ? 'GPS sin permiso. El cronómetro sigue activo.' : 'Esperando señal GPS…';
+  }, {enableHighAccuracy:true,maximumAge:0,timeout:12000});
+}
+function stopTracking(a) {
+  if (a.watch!==null) navigator.geolocation.clearWatch(a.watch);
+  a.watch = null;
+  a.last = null;
+}
+function runStages() {
+  const {warmup,work,rest,repeat,cooldown} = ui.intervals;
+  return [
+    ['Calentamiento',warmup*60],
+    ...Array.from({length:repeat},(_,i)=>[[`Trabajo · ${i+1} / ${repeat}`,work*60],['Recuperación',rest*60]]).flat(),
+    ['Enfriamiento',cooldown*60],
+  ];
+}
+function beginActivity(mode, goal) {
+  if (activity) return navigate('carrera-en-curso');
+  const stages = goal==='intervalos' ? runStages() : [];
+  activity = {mode,goal,stages,stage:stages[0]?.[0],since:Date.now(),accumulated:0,running:true,
+    distance:0,splits:[],lastSplit:0,watch:null,last:null,gpsStatus:'Registro por tiempo'};
+  startTracking();
+  startActiveTimer();
+  navigate('carrera-en-curso');
+}
+function toggleActivity() {
+  const a = activity;
+  if (!a) return;
+  if (a.running) {
+    a.accumulated += Date.now()-a.since;
+    a.running = false;
+    stopTracking(a);
+    stopIdleTimer();
+    a.gpsStatus = 'Actividad en pausa';
+  } else {
+    a.since = Date.now();
+    a.running = true;
+    a.gpsStatus = 'Registro por tiempo';
+    startTracking();
+    startActiveTimer();
+  }
+  render('[data-pausar-actividad]');
+}
+function closeActivity(save) {
+  if (!activity) return;
+  const a = activity;
+  stopTracking(a);
+  if (save) ui.summary = {type:'actividad',mode:a.mode,title:experience.runName(a.mode),
+    duration:activitySeconds(),distance:Math.round(a.distance),splits:a.splits};
+  activity = null;
+  stopIdleTimer();
+  navigate(save?'resumen':'actividad');
+}
+function updateActiveScreens() {
+  if (classWorkout?.running) {
+    const w = classWorkout;
+    const {remaining,elapsed} = classTiming();
+    if (!remaining) classStep(true);
+    else if (state.tab==='clase-en-vivo') {
+      screen.querySelector('.workTop .metric strong').textContent = experience.formatTime(remaining);
+      $('marca-clase').textContent = experience.formatTime(elapsed)+' / '+experience.formatTime(w.total);
+      $('clase-progreso').style.width = (elapsed/w.total*100)+'%';
+    }
+  }
+  const a = activity;
+  if (!a?.running) return;
+  const seconds = activitySeconds();
+  let stageEnd = 0;
+  const current = a.stages.find(([,duration]) => (stageEnd+=duration)>seconds);
+  if ((a.goal==='tiempo'&&seconds>=1800) || (a.goal==='distancia'&&a.distance>=5000) || (a.stages.length&&!current)) {
+    closeActivity(true);
+    return;
+  }
+  if (current) a.stage = current[0]+' · '+experience.formatTime(stageEnd-seconds);
+  if (state.tab==='carrera-en-curso') {
+    $('tiempo-activo').textContent = experience.formatTime(seconds);
+    const metrics = screen.querySelectorAll('.meters .metric strong');
+    metrics[0].textContent = experience.asKm(a.distance);
+    metrics[1].textContent = experience.pace(seconds,a.distance);
+    $('gps-estado').textContent = a.gpsStatus;
+    if ($('intervalo-activo')) $('intervalo-activo').textContent = a.stage;
+  }
+}
+const toggleChoice = (values,value) => values.includes(value) ? values.filter(v=>v!==value) : [...values,value];
+const optionKeys = {day:'day',trend:'trend',history:'historyFilter',yoga:'yoga',library:'library'};
+function chooseOption(group, index) {
+  if (Object.hasOwn(ui.filters,group)) ui.filters[group] = ui.filters[group]===index ? null : index;
+  else if (group==='plan-day') ui.planDraft.days = toggleChoice(ui.planDraft.days,index).sort((a,b)=>a-b);
+  else if (group==='plan-duration') ui.planDraft.duration = index;
+  else if (Object.hasOwn(optionKeys,group)) ui[optionKeys[group]] = index;
+  render(`[data-opcion="${group}"][data-index="${index}"]`);
+}
+function handleScreens(d) {
+  if (d.opcion) chooseOption(d.opcion,Number(d.index));
+  if ('resetFilters' in d) {ui.filters=emptyFilters();render('[data-reset-filters]');}
+  if (d.guardarClase) {
+    ui.saved=toggleChoice(ui.saved,d.guardarClase);
+    toDisk('clases-guardadas',ui.saved);
+    render('[data-guardar-clase]');
+  }
+  if (d.preferencia) {
+    ui.preferences=toggleChoice(ui.preferences,d.preferencia);
+    render(`[data-preferencia="${d.preferencia}"]`);
+  }
+  if ('guardarPreferencias' in d) {
+    toDisk('preferencias',ui.preferences);
+    toast('Preferencias guardadas');
+    navigate('perfil');
+  }
+  if (d.planTipo) {
+    ui.planDraft.types=toggleChoice(ui.planDraft.types,d.planTipo);
+    render(`[data-plan-tipo="${d.planTipo}"]`);
+  }
+  if ('crearPlan' in d) {
+    if (!ui.planDraft.days.length || !ui.planDraft.types.length) return toast('Elige días y actividades para tu plan');
+    ui.trainingPlan=structuredClone(ui.planDraft);
+    toDisk('plan-clases',ui.trainingPlan);
+    navigate('plan');
+  }
+  if (d.empezarClase) beginClass(d.empezarClase);
+  if ('repetirClase' in d) classStep(false,true);
+  if ('siguienteClase' in d) classStep();
+  if ('pausarClase' in d) {pauseClass();navigate('clase-en-pausa');}
+  if ('reanudarClase' in d) resumeClass();
+  if ('terminarClase' in d) finishClass();
+  if (d.iniciarActividad) {
+    const form = screen.querySelector('form[data-intervalos]');
+    if (form && !persistIntervals(form)) return;
+    beginActivity(d.iniciarActividad,d.meta);
+  }
+  if ('pausarActividad' in d) toggleActivity();
+  if ('cancelarActividad' in d) closeActivity(false);
+  if ('terminarActividad' in d) closeActivity(true);
+  if ('guardarResumen' in d && ui.summary && !ui.summary.saved) {
+    const {type,title,...details} = ui.summary;
+    log(type,title,details);
+    ui.summary.saved=true;
+    toast('Guardado en el historial');
+    render();
+  }
+}
+function persistIntervals(form) {
+  if (!form.reportValidity()) return false;
+  ui.intervals = Object.fromEntries([...new FormData(form)].map(([key,value])=>[key,Number(value)]));
+  toDisk('intervalos',ui.intervals);
+  return true;
+}
+
 document.addEventListener('click', event => {
   const el=event.target.closest('button');
   if (!el) return;
   const d=el.dataset;
+  handleScreens(d);
   if ('cerrar' in d) dialog.close();
   if (d.fuente) {
     state.source=d.fuente; state.group=''; state.offset=24; filter(true);
@@ -249,8 +559,28 @@ document.addEventListener('click', event => {
   if ('pausar' in d) togglePause(el);
   if ('siguiente' in d) advance();
 });
-screen.addEventListener('input',event=>{if(event.target.id==='buscar'){state.query=event.target.value;state.offset=24;filter();}});
+screen.addEventListener('input',event=>{
+  if (event.target.id==='buscar') {state.query=event.target.value;state.offset=24;filter();}
+  if (event.target.id==='buscar-clases') {
+    ui.classQuery=event.target.value;
+    const start=$('explorar-inicio');
+    if (start) start.hidden=Boolean(ui.classQuery);
+    $('resultados-clases').innerHTML=!start||ui.classQuery ? experience.results(ui) : '';
+  }
+});
+screen.addEventListener('submit',event=>{
+  if (!event.target.matches('form[data-intervalos]')) return;
+  event.preventDefault();
+  if (persistIntervals(event.target)) toast('Intervalos guardados');
+});
 screen.addEventListener('change',event=>{if(event.target.id==='grupo'){state.group=event.target.value;state.offset=24;filter();}});
 dialog.addEventListener('close',()=>{stop();dialog.replaceChildren();if (state.tab==='progreso') render();});
-addEventListener('hashchange',()=>{if(dialog.open)dialog.close();render();scrollTo(0,0);screen.focus({preventScroll:true});});
+addEventListener('hashchange',()=>{
+  if (dialog.open) dialog.close();
+  if (state.tab==='clase-en-vivo' && location.hash!=='#clase-en-vivo') pauseClass();
+  render();
+  screen.classList.add('entrando');
+  scrollTo(0,0);
+  screen.focus({preventScroll:true});
+});
 render();

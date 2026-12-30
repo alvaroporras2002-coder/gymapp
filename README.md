@@ -1,6 +1,8 @@
 # Intervalo
 
-Prototipo web de entrenamiento para iPhone. Incluye fichas de ejercicio, búsqueda, biblioteca independiente de demostraciones, armado de sesión, temporizador y progreso almacenado en el navegador.
+Prototipo web de entrenamiento para iPhone con las 24 pantallas del diseño de Intervalo. La navegación reúne Hoy, Clases, Actividad y Perfil.
+
+Las clases tienen guías por bloques con instrucciones, temporizador y video en los movimientos con demostración. Desde Actividad se puede registrar tiempo y, con permiso de ubicación, distancia y ritmo en carrera o caminata. El historial, los planes y las preferencias se guardan en este navegador. Los valores de ejemplo se identifican en pantalla.
 
 ## Ejecutar
 
@@ -14,7 +16,7 @@ Cada video CC0 puede reproducirse desde su URL fijada cuando falta la copia loca
 
 - **Catálogo original** conserva las 120 fichas numeradas. Solo las variantes con una demostración equivalente o propia revisada habilitan el reproductor y el botón de añadir a una sesión.
 - **Biblioteca de video** contiene 143 movimientos fotorrealistas con sus nombres y equipo, de forma independiente del catálogo original.
-- La fotografía se guarda por familia en `assets/fotos/`.
+- Las portadas de las 24 pantallas están en `assets/fotos/editorial/`. Las fuentes y sus licencias están en `assets/tipografia/`.
 - Los videos, pósteres, GIF y secuencias WebP se separan dentro de `assets/demostraciones/`. El paquete **Gymapp_Intervalo_Fotogramas_01.zip** y **Gymapp_Intervalo_Fotogramas_02.zip** contienen las secuencias numeradas de los videos y de las demostraciones propias.
 
 Si cambias los pósteres, recompón las láminas con `python3 scripts/preparar_miniaturas.py` (Pillow). Después de editar metadatos, regenera `data/catalogo.js` con `python3 scripts/compilar_catalogo.py`. El catálogo de medios y sus fuentes están documentados en [Procedencia](docs/PROCEDENCIA.md).
